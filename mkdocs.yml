@@ -1,0 +1,77 @@
+site_name: CascadeWater Research
+site_url: https://dadiyorto-wendi.github.io/cascadewater-research/
+site_description: >-
+  European research on compound heat, drought and wildfire hazards,
+  water stress and critical-infrastructure risk.
+repo_url: https://github.com/dadiyorto-wendi/cascadewater-research
+repo_name: dadiyorto-wendi/cascadewater-research
+edit_uri: edit/main/docs/
+copyright: Evidence synthesis updated 3 August 2026
+strict: true
+
+theme:
+  name: material
+  language: en
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Decision summary: europe_compound_climate_infrastructure_summary.md
+  - Deep research: europe_compound_climate_infrastructure_deep_research.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/dadiyorto-wendi/cascadewater-research
+      name: CascadeWater Research on GitHub

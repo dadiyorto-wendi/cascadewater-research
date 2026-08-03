@@ -4,7 +4,7 @@
 
 **Evidence cutoff:** 3 August 2026  
 **Geographic scope:** Europe, including EU and closely connected non-EU electricity, river-basin and civil-protection systems  
-**Companion documents:** [Europe decision summary](./europe_compound_climate_infrastructure_summary.md) · [Global deep-research synthesis](./climate_compound_extremes_deep_research.md)
+**Companion document:** [Europe decision summary](./europe_compound_climate_infrastructure_summary.md)
 
 > **Live-event caution.** The July–August 2026 heat, drought, wildfire and Danube energy emergency was still evolving at the cutoff. This document time-stamps operational claims. Rapid attribution studies for the 2026 fires and drought are not yet peer-reviewed; they are presented as provisional evidence, not final estimates.
 >
@@ -575,10 +575,10 @@ A reproducible indicator for hazard $h$, region $r$, time step $t$ is:
 $$
 I_{h,r}(t)
 =\mathbf{1}
-\bigl[
+[
 X_{h,r}(t)\succeq u_{h,r}(t)
 \ \mathrm{and\ persistence\ rules\ hold}
-\bigr].
+].
 $$
 
 Thresholds should include two parallel views:
@@ -603,7 +603,7 @@ A $k$-fold compound state exists when $C_r(t)\ge k$. For a specified set of haza
 $$
 T_{\cap,r}
 =\sum_t
-\biggl(\prod_{h\in\mathcal H} I_{h,r}(t)\biggr)\Delta t.
+(\prod_{h\in\mathcal H} I_{h,r}(t))\Delta t.
 $$
 
 For two event sets $A$ and $B$, the Jaccard overlap is:
@@ -640,10 +640,10 @@ where $\tau$ is a pre-declared impact/recovery-memory window. Direction matters:
 
 $$
 K_{a\rightarrow b}
-=\max\biggl\{
+=\max\{
 0,\,
 1-\frac{g_{a\rightarrow b}}{\tau_{a\rightarrow b}}
-\biggr\}.
+\}.
 $$
 
 with $K=1$ for overlap and $K=0$ once the recovery window has elapsed.
@@ -685,9 +685,9 @@ $$
 r_{A\rightarrow B}(\tau)
 =\frac{1}{N_A}
 \sum_{a\in A}
-\mathbf{1}\bigl[
+\mathbf{1}[
 \exists\,b\in B:\ 0\le s_b-e_a\le\tau
-\bigr].
+].
 $$
 
 Event coincidence analysis can identify direction, lag and changes through time ([Donges et al., *European Physical Journal Special Topics*, 2016 preprint](https://arxiv.org/abs/1508.03534)). Report both trigger and precursor rates, because many $A$ events may be followed by $B$, while they account for only a small share of all $B$ events.
@@ -741,9 +741,9 @@ For cross-border energy, replace geographic area with a network metric:
 $$
 N_{\mathrm{import\text{-}stressed}}(t)
 =\sum_z
-\mathbf{1}\bigl[
+\mathbf{1}[
 R_z^{\mathrm{import}}(t)>H_z^{\mathrm{import}}(t)
-\bigr].
+].
 $$
 
 Here $R_z^{\mathrm{import}}(t)$ is zone $z$'s net import requirement and $H_z^{\mathrm{import}}(t)$ is its available import headroom. Simulate flows on the actual flow-based transmission domain. Neighbouring countries’ energy balances cannot be added as if interconnector constraints did not exist.
@@ -767,9 +767,9 @@ Asset repair is not the same as service recovery. For service $s(t)$ relative to
 $$
 R_s
 =\int_{t_0}^{t_1}
-\biggl[
-1-\min\biggl\{1,\frac{s(t)}{s_0(t)}\biggr\}
-\biggr]\,dt.
+[
+1-\min\{1,\frac{s(t)}{s_0(t)}\}
+]\,dt.
 $$
 
 Report the minimum service level, time to initial restoration, time to full recovery and the population or critical customers affected. Examples include customer-hours without power, population-hours without safe water, patient-hours above safe indoor temperature and train-tonne-hours unavailable.
