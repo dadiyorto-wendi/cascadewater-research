@@ -43,17 +43,10 @@ For suppression, **usable water** is the minimum capacity across a delivery chai
 
 $$
 Q_{\mathrm{effective}}(t)
-= \min\!\left\{
-Q_{\mathrm{source}},
-Q_{\mathrm{abstraction}},
-Q_{\mathrm{treatment/refill}},
-Q_{\mathrm{transport}},
-Q_{\mathrm{pump/network}},
-Q_{\mathrm{safe\ application}}
-\right\}.
+=\min_{j\in\mathcal{C}} Q_j(t).
 $$
 
-A full reservoir does not help if access is blocked; a nearby sea does not help an aircraft grounded by gale-force wind; a functioning hydrant does not help if a feeder outage stops its booster pump; and high theoretical pipe flow is unsafe if it collapses residual pressure needed elsewhere. This chain separates four often-confused water problems:
+Here $\mathcal{C}$ contains the source, abstraction, treatment/refill, transport, pump/network and safe-application stages. A full reservoir does not help if access is blocked; a nearby sea does not help an aircraft grounded by gale-force wind; a functioning hydrant does not help if a feeder outage stops its booster pump; and high theoretical pipe flow is unsafe if it collapses residual pressure needed elsewhere. This chain separates four often-confused water problems:
 
 1. **Basin scarcity:** river, reservoir or groundwater storage is low over weeks to seasons.
 2. **Local source access:** the water is too shallow, turbid, distant, environmentally restricted or physically inaccessible to the relevant vehicle or aircraft.
@@ -80,7 +73,7 @@ A hydraulic model should be run as an extended-period simulation, not a single p
 $$
 Q_i^{\mathrm{delivered}}(t)
 =Q_i^{\mathrm{requested}}(t)\,
-g\!\left(P_i(t)\right).
+g(P_i(t)).
 $$
 
 where $g(P)$ falls below one when pressure is insufficient. Scenarios should combine ordinary heatwave demand, multiple structure ignitions, hydrant/fire-service withdrawals, tank depletion, a pump or feeder failure, pipe damage and operator access constraints. Report:
@@ -253,7 +246,7 @@ For resource $q$, define demand $D_q(t)$, available effective capacity $A_q(t)$,
 
 $$
 \begin{aligned}
-S_q(t) &= \max\!\left[0,D_q(t)-A_q(t)\right],\\
+S_q(t) &= \max\{0,D_q(t)-A_q(t)\},\\
 \mathrm{RSI}_q(t) &= \frac{D_q(t)}{A_q(t)}.
 \end{aligned}
 $$
@@ -413,16 +406,10 @@ For an infrastructure service, a useful conceptual model is:
 
 $$
 \mathrm{Risk}
-=f\!\left(
-\begin{array}{c}
-\mathrm{joint\ hazard},\ \mathrm{exposure},\ \mathrm{component\ fragility},\\
-\mathrm{network\ dependencies},\ \mathrm{response\ capacity},\
-\mathrm{recovery\ memory}
-\end{array}
-\right).
+=f(H_c,E,F,D,K,R).
 $$
 
-The formulation matters because a Fire Weather Index map does not represent ignition, suppression capacity, asset exposure or outage consequences. Likewise, a nuclear unit’s rated power does not show whether replacement supply can traverse the European grid during a regional heatwave.
+Here $H_c$ is the compound hazard, $E$ exposure, $F$ component fragility, $D$ network dependency, $K$ response capacity and $R$ recovery memory. The formulation matters because a Fire Weather Index map does not represent ignition, suppression capacity, asset exposure or outage consequences. Likewise, a nuclear unit’s rated power does not show whether replacement supply can traverse the European grid during a regional heatwave.
 
 ---
 
@@ -587,12 +574,11 @@ A reproducible indicator for hazard $h$, region $r$, time step $t$ is:
 
 $$
 I_{h,r}(t)
-=\mathbf{1}\!\left\{
-\begin{array}{l}
-X_{h,r}(t)\ \mathrm{crosses\ threshold}\ u_{h,r}(t),\\
-\mathrm{and\ the\ persistence\ rules\ are\ met}
-\end{array}
-\right\}.
+=\mathbf{1}
+\bigl[
+X_{h,r}(t)\succeq u_{h,r}(t)
+\ \mathrm{and\ persistence\ rules\ hold}
+\bigr].
 $$
 
 Thresholds should include two parallel views:
@@ -617,7 +603,7 @@ A $k$-fold compound state exists when $C_r(t)\ge k$. For a specified set of haza
 $$
 T_{\cap,r}
 =\sum_t
-\left(\prod_{h\in\mathcal H} I_{h,r}(t)\right)\Delta t.
+\biggl(\prod_{h\in\mathcal H} I_{h,r}(t)\biggr)\Delta t.
 $$
 
 For two event sets $A$ and $B$, the Jaccard overlap is:
@@ -641,7 +627,7 @@ The distinction is useful: nearly every very-low-flow day might occur during hea
 Exact simultaneity is too restrictive for systems with memory. For event $a$ ending at $e_a$ and event $b$ starting at $s_b$, define the non-overlap gap:
 
 $$
-g_{a\rightarrow b}=\max\!\left(0,s_b-e_a\right).
+g_{a\rightarrow b}=\max\{0,s_b-e_a\}.
 $$
 
 The pair is operationally compound when:
@@ -654,10 +640,10 @@ where $\tau$ is a pre-declared impact/recovery-memory window. Direction matters:
 
 $$
 K_{a\rightarrow b}
-=\max\!\left(
+=\max\biggl\{
 0,\,
 1-\frac{g_{a\rightarrow b}}{\tau_{a\rightarrow b}}
-\right).
+\biggr\}.
 $$
 
 with $K=1$ for overlap and $K=0$ once the recovery window has elapsed.
@@ -699,9 +685,9 @@ $$
 r_{A\rightarrow B}(\tau)
 =\frac{1}{N_A}
 \sum_{a\in A}
-\mathbf{1}\!\left\{
+\mathbf{1}\bigl[
 \exists\,b\in B:\ 0\le s_b-e_a\le\tau
-\right\}.
+\bigr].
 $$
 
 Event coincidence analysis can identify direction, lag and changes through time ([Donges et al., *European Physical Journal Special Topics*, 2016 preprint](https://arxiv.org/abs/1508.03534)). Report both trigger and precursor rates, because many $A$ events may be followed by $B$, while they account for only a small share of all $B$ events.
@@ -755,9 +741,9 @@ For cross-border energy, replace geographic area with a network metric:
 $$
 N_{\mathrm{import\text{-}stressed}}(t)
 =\sum_z
-\mathbf{1}\!\left\{
+\mathbf{1}\bigl[
 R_z^{\mathrm{import}}(t)>H_z^{\mathrm{import}}(t)
-\right\}.
+\bigr].
 $$
 
 Here $R_z^{\mathrm{import}}(t)$ is zone $z$'s net import requirement and $H_z^{\mathrm{import}}(t)$ is its available import headroom. Simulate flows on the actual flow-based transmission domain. Neighbouring countries’ energy balances cannot be added as if interconnector constraints did not exist.
@@ -781,9 +767,9 @@ Asset repair is not the same as service recovery. For service $s(t)$ relative to
 $$
 R_s
 =\int_{t_0}^{t_1}
-\left[
-1-\min\!\left(1,\frac{s(t)}{s_0(t)}\right)
-\right]\,dt.
+\biggl[
+1-\min\biggl\{1,\frac{s(t)}{s_0(t)}\biggr\}
+\biggr]\,dt.
 $$
 
 Report the minimum service level, time to initial restoration, time to full recovery and the population or critical customers affected. Examples include customer-hours without power, population-hours without safe water, patient-hours above safe indoor temperature and train-tonne-hours unavailable.
