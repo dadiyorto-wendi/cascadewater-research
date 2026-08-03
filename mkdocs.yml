@@ -41,7 +41,7 @@ theme:
 
 nav:
   - Home: index.md
-  - Decision summary: europe_compound_climate_infrastructure_summary.md
+  - Research summary: europe_compound_climate_infrastructure_summary.md
   - Deep research: europe_compound_climate_infrastructure_deep_research.md
 
 plugins:

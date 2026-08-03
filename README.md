@@ -19,7 +19,7 @@ the first successful documentation workflow.
 
 | Document | Purpose |
 |---|---|
-| [Decision summary](docs/europe_compound_climate_infrastructure_summary.md) | Concise findings, infrastructure implications, metrics and priority actions |
+| [Research summary](docs/europe_compound_climate_infrastructure_summary.md) | Concise findings, infrastructure implications, metrics and priority actions |
 | [Deep-research report](docs/europe_compound_climate_infrastructure_deep_research.md) | Full evidence synthesis, equations, tables, diagrams, case studies and modelling framework |
 
 **Evidence cutoff:** 3 August 2026.

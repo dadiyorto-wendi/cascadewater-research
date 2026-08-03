@@ -12,7 +12,7 @@ services that must continue operating during an emergency: water supply,
 firefighting, electricity, nuclear and thermal cooling, hydropower, transport,
 telecommunications, healthcare and civil protection.
 
-[Read the decision summary](europe_compound_climate_infrastructure_summary.md){ .md-button .md-button--primary }
+[Read the research summary](europe_compound_climate_infrastructure_summary.md){ .md-button .md-button--primary }
 [Explore the deep research](europe_compound_climate_infrastructure_deep_research.md){ .md-button }
 
 !!! warning "Evidence cutoff: 3 August 2026"
@@ -49,7 +49,7 @@ flowchart LR
 
 ## How to use the documents
 
-- Start with the **[decision summary](europe_compound_climate_infrastructure_summary.md)**
+- Start with the **[research summary](europe_compound_climate_infrastructure_summary.md)**
   for the principal findings and actions.
 - Use the **[deep-research report](europe_compound_climate_infrastructure_deep_research.md)**
   for the complete evidence chain, equations, data architecture, modelling

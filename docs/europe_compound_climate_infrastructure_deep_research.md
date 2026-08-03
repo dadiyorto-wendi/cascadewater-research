@@ -4,7 +4,7 @@
 
 **Evidence cutoff:** 3 August 2026  
 **Geographic scope:** Europe, including EU and closely connected non-EU electricity, river-basin and civil-protection systems  
-**Companion document:** [Europe decision summary](./europe_compound_climate_infrastructure_summary.md)
+**Companion document:** [Europe research summary](./europe_compound_climate_infrastructure_summary.md)
 
 > **Live-event caution.** The July–August 2026 heat, drought, wildfire and Danube energy emergency was still evolving at the cutoff. This document time-stamps operational claims. Rapid attribution studies for the 2026 fires and drought are not yet peer-reviewed; they are presented as provisional evidence, not final estimates.
 >
@@ -14,7 +14,7 @@
 
 ## How to read this report
 
-This document is organised **answer first**. Sections 1–3 address critical infrastructure, seasonal shift and resource magnification; Sections 4–7 synthesise the European hazard evidence and the current Danube case; Sections 8–9 provide the quantification and modelling framework. Readers needing only the main conclusions and actions can use the separate [Europe decision summary](./europe_compound_climate_infrastructure_summary.md).
+This document is organised **answer first**. Sections 1–3 address critical infrastructure, seasonal shift and resource magnification; Sections 4–7 synthesise the European hazard evidence and the current Danube case; Sections 8–9 provide the quantification and modelling framework. Readers needing only the main conclusions and actions can use the separate [Europe research summary](./europe_compound_climate_infrastructure_summary.md).
 
 ## 1. Critical-infrastructure vulnerability
 

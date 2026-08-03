@@ -1,6 +1,6 @@
 # Europe Compound Climate and Critical-Infrastructure Risk
 
-## Decision summary: heat, drought, wildfire, water and cross-border energy
+## Research summary: heat, drought, wildfire, water and cross-border energy
 
 **Evidence cutoff:** 3 August 2026  
 **Full methods and evidence:** [Europe deep-research report](./europe_compound_climate_infrastructure_deep_research.md)
@@ -21,6 +21,16 @@
 10. **Count service loss, not only hazard severity.** Key outcomes are unmet water flow, pressure-deficit hours, qualified crew-hour deficits, electricity reserve/import headroom, expected energy not served, patient/outage-hours and time to recovery.
 
 ## How the cascade travels
+
+The cascade is a sequence of connected pressures rather than a single disaster:
+
+1. **Heat and rainfall deficit create the common starting conditions.** Persistent heat raises evaporation and water temperature while limited rainfall lowers soil moisture, river flow and reservoir inflow. Soils and vegetation become more flammable at the same time that less cool water is available for ecosystems, supply and power generation.
+2. **Supply falls while demand rises.** Low or warm rivers can reduce hydropower output and constrain nuclear or thermal generation through intake, efficiency or environmental-discharge limits. Meanwhile, hot weather increases electricity demand for cooling and raises water demand from households, agriculture, industry and emergency services.
+3. **The energy impact can cross borders.** A domestic generation gap is initially managed through storage, reserves, demand response and imports. If neighbouring countries are experiencing the same heat or drought, spare generation and interconnector headroom may also be limited, increasing congestion, balancing needs and prices. This creates regional stress without implying that a blackout is inevitable.
+4. **Wildfire creates a reinforcing emergency-response loop.** Dry fuels and extreme fire weather can produce several incidents at once, sharply increasing demand for water, crews and aircraft. Fire can then damage electricity feeders, telecoms, roads and pumping equipment, reducing the very capacity needed for containment. Slower containment allows further fire growth and resource demand.
+5. **Impacts can continue after the flames or heat subside.** Burned catchments shed water, sediment, ash and debris rapidly during later rainfall. This can trigger flash flooding, damage intakes and roads, and create a second drinking-water treatment and infrastructure emergency before the first event has fully recovered.
+
+The highest risk occurs where these pathways meet at a shared bottleneck—such as a river, pumping station, electricity interconnector, firefighting fleet or exhausted workforce—and overlap for longer than the system’s available reserve or recovery time.
 
 ~~~mermaid
 flowchart TD
